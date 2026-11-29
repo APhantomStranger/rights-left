@@ -223,6 +223,7 @@
   .share-copy{border-top:1px solid var(--line);margin-top:4px;padding-top:10px;
     font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--blue-bright)}
   @media(max-width:520px){.share-pop{left:auto;right:0}}
+  .share-wrap.align-right .share-pop,.share-wrap.align-right .share-toast{left:auto;right:0}
 
   /* entry points to the All Weeks archive */
   .hero-archive-btn{all:unset;cursor:pointer;align-self:flex-end;margin-bottom:4px;
@@ -573,7 +574,7 @@ function weekUrl(weekLabel){
 // tags instead. So the shared text below applies to the other three.
 const SHARE_BASE="America's Changelog With Eyes on the Trump Administration";
 const SHARE_TAIL="Keeping track of what's been lost in America";
-const SHARE_HASHTAGS="#politics #elections #democrats #trump #resistance";
+const SHARE_HASHTAGS="#politics #elections #democrats #trump #resistance #resist #trumpisafailure #antifa";
 function shareText(weekLabel){
   return SHARE_BASE+"\nFor the week of "+formatWeekRange(weekLabel)+"\n"+SHARE_TAIL;
 }
@@ -581,9 +582,7 @@ function shareText(weekLabel){
 // parameter, and its platform rules don't allow pre-filling a person's post.
 // So for Facebook the text is copied to the clipboard as the share window
 // opens, ready to paste. (`copy` marks a target that needs that.)
-function shareTargets(weekLabel){
-  const url=weekUrl(weekLabel);
-  const text=shareText(weekLabel);
+function shareTargets(url,text){
   const tagged=text+"\n"+SHARE_HASHTAGS;
   const u=encodeURIComponent(url);
   return [
@@ -592,6 +591,13 @@ function shareTargets(weekLabel){
     {name:"Facebook", href:"https://www.facebook.com/sharer/sharer.php?u="+u, copy:text},
     {name:"Reddit",   href:"https://www.reddit.com/submit?url="+u+"&title="+encodeURIComponent(text)},
   ];
+}
+
+// The MAGA Crime Tracker page shares its own address (rightsleft.org/#crimes)
+// with the same targets and hashtags as the weekly Record.
+function crimesUrl(){ return location.origin+location.pathname+"#crimes"; }
+function crimesShareText(){
+  return "The MAGA Crime Tracker\nCharges, convictions, lawsuits and investigations against Trump and his allies\n"+SHARE_TAIL;
 }
 
 // Copy a string, with a fallback for browsers/contexts without the
@@ -709,7 +715,12 @@ function PieChart({data,onSelect}){
   </div>);
 }
 
-function ShareMenu({weekLabel}){
+// Used on the Record (one week: weekLabel) and on the MAGA Crime Tracker
+// page (crimes). Same menu either way; only the link, text and labels differ.
+function ShareMenu({weekLabel,crimes,alignRight}){
+  const shareUrl=crimes ? crimesUrl() : weekUrl(weekLabel);
+  const shareTxt=crimes ? crimesShareText() : shareText(weekLabel);
+  const label=crimes ? "Share this page" : "Share this week";
   const [open,setOpen]=React.useState(false);
   const [copied,setCopied]=React.useState(false);
   const wrapRef=React.useRef(null);
@@ -730,7 +741,7 @@ function ShareMenu({weekLabel}){
   React.useEffect(()=>{ setCopied(false); setOpen(false); setToast(""); },[weekLabel]);
 
   function copyLink(){
-    copyToClipboard(weekUrl(weekLabel),
+    copyToClipboard(shareUrl,
       ()=>{ setCopied(true); setTimeout(()=>setCopied(false),1800); });
   }
 
@@ -750,13 +761,13 @@ function ShareMenu({weekLabel}){
     else { window.open(target.href,"_blank"); }   // popup blocked: plain new tab
   }
 
-  return (<span className="share-wrap" ref={wrapRef}>
+  return (<span className={"share-wrap"+(alignRight?" align-right":"")} ref={wrapRef}>
     <button className="share-btn" onClick={()=>{ setToast(""); setOpen(o=>!o); }}
       aria-haspopup="true" aria-expanded={open}
-      title="Share this week">⇪ Share</button>
+      title={label}>⇪ Share</button>
     {open && <div className="share-pop" role="menu">
-      <div className="share-pop-h">Share this week</div>
-      {shareTargets(weekLabel).map(s=>(
+      <div className="share-pop-h">{label}</div>
+      {shareTargets(shareUrl,shareTxt).map(s=>(
         <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer"
           role="menuitem"
           onClick={s.copy ? (ev=>shareWithCopiedText(ev,s)) : (()=>setOpen(false))}>
@@ -941,7 +952,7 @@ function CrimeTracker({onBack}){
     <section className="record"><div className="wrap">
       <div className="rhead">
         <span>MAGA Crime Tracker — newest developments first</span>
-        <span>{filtered ? shown.length+" matching" : all.length+" matters"}</span>
+        <span>{filtered ? shown.length+" matching" : all.length+" matters"}<ShareMenu crimes alignRight/></span>
       </div>
       <div className="grid">
         <nav className="archive" aria-label="Offenses and groups">
