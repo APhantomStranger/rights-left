@@ -593,9 +593,12 @@ function shareTargets(url,text){
   ];
 }
 
-// The MAGA Crime Tracker page shares its own address (rightsleft.org/#crimes)
-// with the same targets and hashtags as the weekly Record.
-function crimesUrl(){ return location.origin+location.pathname+"#crimes"; }
+// The MAGA Crime Tracker page shares rightsleft.org/crimes/ — a small page
+// carrying the MAGA Crime Tracker preview image (og-image-crimes.png) that
+// forwards visitors to rightsleft.org/#crimes. (Social sites ignore the
+// "#crimes" part of a link, so sharing /#crimes would show the main card.)
+// Same targets and hashtags as the weekly Record.
+function crimesUrl(){ return location.origin+location.pathname.replace(/[^\/]*$/,"")+"crimes/"; }
 function crimesShareText(){
   return "The MAGA Crime Tracker\nCharges, convictions, lawsuits and investigations against Trump and his allies\n"+SHARE_TAIL;
 }
