@@ -14322,6 +14322,20 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
    "week_of": "Dec 7, 2026"
   },
+  "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028": {
+   "_date": "2026-12-13",
+   "category": "",
+   "dates": "Dec 13",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Guardian",
+   "score": 3,
+   "srcdate": "Dec 13, 2026",
+   "srcdesc": "With AOC declining to run, who’s the great progressive hope for president in 2028?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028",
+   "week_of": "Dec 7, 2026"
+  },
   "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say": {
    "_date": "2026-12-13",
    "category": "",
@@ -14474,6 +14488,20 @@
    "srcdate": "Dec 12, 2026",
    "srcdesc": "Which Democrats might run for president in 2028?",
    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028",
+   "week_of": "Dec 7, 2026"
+  },
+  "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028": {
+   "_date": "2026-12-13",
+   "category": "",
+   "dates": "Dec 13",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Guardian",
+   "score": 4,
+   "srcdate": "Dec 13, 2026",
+   "srcdesc": "Which Republicans might run for president in 2028?",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
    "week_of": "Dec 7, 2026"
   },
   "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia": {
@@ -18102,6 +18130,7 @@
   "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
   "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
   "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+  "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028",
   "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
   "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
   "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
@@ -18113,6 +18142,7 @@
   "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
   "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
   "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028",
+  "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
   "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
   "https://www.theguardian.com/us-news/video/2026/dec/09/nancy-pelosi-signs-off-with-emotional-speech-on-house-floor-video",
   "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
