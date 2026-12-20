@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name  "rights-left-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ candidates/ index.html
+          git add -A data/ candidates/ index.html week/ crimes/ sitemap.xml feed.xml robots.txt
           git commit -m "Ingest approved entries ($(date -u +%Y-%m-%d))" || echo "nothing to commit"
           git push
 

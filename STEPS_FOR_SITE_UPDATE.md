@@ -58,6 +58,16 @@ It runs Enrich → Ingest (also saves your note to `data/notes/` and applies the
 
 Load rightsleft.org (no `#week=…` on the end; hard refresh if it looks stale).
 
+## Search pages, sitemap and RSS (automatic)
+
+Every Ingest or Rebuild also writes plain-HTML pages that Google and link previews can read. Nothing extra to do each week.
+
+- `week/<YYYY-MM-DD>/` — one page per week (e.g. rightsleft.org/week/2026-12-14/), with a button into the interactive record.
+- `crimes/<name>-<id>/` — one page per MAGA Crime Tracker case (e.g. rightsleft.org/crimes/cory-mills-i-173/).
+- `sitemap.xml` (every page, for Google), `feed.xml` (RSS of the last 20 weeks), `robots.txt`.
+- These are rebuilt from the workbooks every time — never edit them by hand. The hand-made `crimes/index.html` share page is left alone.
+- One-time setup: add rightsleft.org to Google Search Console and submit `https://rightsleft.org/sitemap.xml`.
+
 ## MAGA Crime Tracker — reference
 
 - Page: rightsleft.org/#crimes (the "MAGA Crime Tracker" link next to The Record).

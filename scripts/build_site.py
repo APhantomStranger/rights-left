@@ -2,7 +2,8 @@
 """
 build_site.py — Stage 3 of the Rights Left pipeline (REBUILD SITE).
 
-Reads the master workbook and regenerates rights-left.html in the repo root.
+Reads the master workbook and regenerates index.html in the repo root, plus the
+plain-HTML week/case pages, sitemap.xml, feed.xml and robots.txt (static_pages.py).
 Called automatically by the ingest workflow after new rows are appended.
 
 Usage:
@@ -209,6 +210,8 @@ def main():
                     help="MAGA Crime Tracker workbook (optional)")
     ap.add_argument("--out", default="index.html",
                     help="Output HTML path (default: index.html in repo root)")
+    ap.add_argument("--no-pages", action="store_true",
+                    help="Skip the plain-HTML week/case pages, sitemap.xml, feed.xml and robots.txt")
     args = ap.parse_args()
 
     if not os.path.exists(TEMPLATE_PATH):
@@ -259,6 +262,13 @@ def main():
         f.write(html)
     print(f"Wrote {args.out} ({len(html):,} bytes)")
     print(f"  {site['total']} entries, {site['weeks']} weeks, {len(cats)} categories")
+
+    # Plain-HTML pages for search engines and link previews (week/, crimes/<case>/,
+    # sitemap.xml, feed.xml, robots.txt), written next to index.html.
+    if not args.no_pages:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import static_pages
+        static_pages.build(os.path.dirname(os.path.abspath(args.out)), groups, indiv["matters"])
 
 
 if __name__ == "__main__":
