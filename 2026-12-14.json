@@ -5348,6 +5348,20 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
    "week_of": "Dec 14, 2026"
   },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": {
+   "_date": "2026-12-20",
+   "category": "",
+   "dates": "Dec 20",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Al Jazeera",
+   "score": 2,
+   "srcdate": "Dec 20, 2026",
+   "srcdesc": "Students narrowly escape university fire in Hama, Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "week_of": "Dec 14, 2026"
+  },
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss": {
    "_date": "2026-12-20",
    "category": "",
@@ -15526,6 +15540,20 @@
    "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
    "week_of": "Dec 14, 2026"
   },
+  "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html": {
+   "_date": "2026-12-20",
+   "category": "",
+   "dates": "Dec 20",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The New York Times",
+   "score": 4,
+   "srcdate": "Dec 20, 2026",
+   "srcdesc": "Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law",
+   "url": "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html",
+   "week_of": "Dec 14, 2026"
+  },
   "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html": {
    "_date": "2026-12-16",
    "category": "",
@@ -22131,6 +22159,7 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
@@ -23319,6 +23348,7 @@
   "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
   "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
   "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+  "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html",
   "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
   "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest",
   "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/a-un-panel-accuses-putin-of-directing-the-indoctrination-of-ukrainians-in-occupied-areas",
