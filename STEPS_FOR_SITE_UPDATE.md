@@ -27,7 +27,7 @@ The strongest matches are at the top (use the filter arrow on Date to sort by da
   - *New case:* leave Matter ID blank. Type, Offense, Status and Summary are optional — enrich fills blanks from the article. Paste a court record link into **Court Record** when you have one.
   - Rows from the general search have no name — type the person's name before marking `y`.
   - Use **Charged** for charges and **Convicted** only for convictions; the site words entries the same way.
-- **My Note tab (optional)** — type a title and your personal note, one paragraph per row, in the yellow cells. It goes at the top of this week's newsletter under "From the Editor", signed "— Chris" (editable), and the title is added to the email subject. Leave it blank to send without a note.
+- **My Note tab (optional)** — type a title and your personal note, one paragraph per row, in the yellow cells. It goes at the top of this week's newsletter under "From the Editor", signed "— Christopher From RightsLeft" (editable), and the title is added to the email subject. Leave it blank to send without a note.
 
 Save.
 

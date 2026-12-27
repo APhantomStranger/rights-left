@@ -20,7 +20,7 @@ before running Ingest. Format:
 
     Second paragraph. Bare links like https://example.com become clickable.
 
-    — Chris
+    — Christopher From RightsLeft
 
 A note typed in the sheet replaces an uploaded file for the same week.
 """
@@ -31,7 +31,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 NOTE_TAB = "My Note"
 NOTES_DIR = os.path.join("data", "notes")
-DEFAULT_SIGNOFF = "— Chris"
+DEFAULT_SIGNOFF = "— Christopher From RightsLeft"
 
 # Fixed cells on the tab (column B holds what you type)
 TITLE_CELL = "B4"
