@@ -1232,6 +1232,34 @@
    "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
    "week_of": "Dec 21, 2026"
   },
+  "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Hill",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+   "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Hill",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he will not sign chip export bill because it's 'not necessary'",
+   "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+   "week_of": "Dec 21, 2026"
+  },
   "https://thehill.com/homenews/analysis/6298464-trump-administration-red-cross-deal/": {
    "_date": "2026-12-23",
    "category": "",
@@ -1498,6 +1526,20 @@
    "url": "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
    "week_of": "Dec 21, 2026"
   },
+  "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Hill",
+   "score": 7,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Democrats lay groundwork for investigating Trump from every angle",
+   "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
+   "week_of": "Dec 21, 2026"
+  },
   "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/": {
    "_date": "2026-12-24",
    "category": "",
@@ -1538,6 +1580,20 @@
    "srcdate": "Dec 25, 2026",
    "srcdesc": "Top House Democrat clashes with Justice Department over Epstein files",
    "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Hill",
+   "score": 2,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Ocasio-Cortez warns military intervention in Cuba would result in 'more suffering’",
+   "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
    "week_of": "Dec 21, 2026"
   },
   "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/": {
@@ -4032,6 +4088,20 @@
    "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Al Jazeera",
+   "score": 5,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss": {
    "_date": "2026-12-27",
    "category": "",
@@ -4060,6 +4130,20 @@
    "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Al Jazeera",
+   "score": 2,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Serbia’s student-backed Saicic declares victory in presidential election",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss": {
    "_date": "2026-12-27",
    "category": "",
@@ -4072,6 +4156,20 @@
    "srcdate": "Dec 27, 2026",
    "srcdesc": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Al Jazeera",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
    "week_of": "Dec 21, 2026"
   },
   "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss": {
@@ -5460,6 +5558,20 @@
    "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Axios",
+   "score": 6,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+   "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism": {
    "_date": "2026-12-27",
    "category": "",
@@ -5626,6 +5738,20 @@
    "srcdate": "Dec 23, 2026",
    "srcdesc": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "BBC News",
+   "score": 6,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he plans to ban US cash transfers to Somalia",
+   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
    "week_of": "Dec 21, 2026"
   },
   "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss": {
@@ -6468,6 +6594,20 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.bloomberg.com/news/articles/2026-12-27/brazil-extradites-alleged-russian-spy-as-soccer-star-returns": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Bloomberg",
+   "score": 1,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Brazil Extradites Alleged Russian Spy as Soccer Star Returns",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/brazil-extradites-alleged-russian-spy-as-soccer-star-returns",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war": {
    "_date": "2026-12-27",
    "category": "",
@@ -6480,6 +6620,20 @@
    "srcdate": "Dec 27, 2026",
    "srcdesc": "GOP Senator Schmitt Makes Case for Sanctions on Cuba, Not War",
    "url": "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Bloomberg",
+   "score": 2,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
    "week_of": "Dec 21, 2026"
   },
   "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured": {
@@ -6496,6 +6650,20 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Bloomberg",
+   "score": 1,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Serbs Elect President as Student Force Finalizes Power Shift",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia": {
    "_date": "2026-12-27",
    "category": "",
@@ -6508,6 +6676,20 @@
    "srcdate": "Dec 27, 2026",
    "srcdesc": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
    "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "Bloomberg",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
    "week_of": "Dec 21, 2026"
   },
   "https://www.bloomberg.com/news/features/2026-12-22/trump-s-150-million-no-bid-contract-reveals-new-foreign-aid-approach-in-africa": {
@@ -7462,6 +7644,20 @@
    "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "CBS News",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he won't sign chip export bill, but will allow it to move forward",
+   "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.cbsnews.com/news/trump-farm-bill-2026/": {
    "_date": "2026-12-22",
    "category": "",
@@ -7642,6 +7838,20 @@
    "srcdate": "Dec 26, 2026",
    "srcdesc": "12/26: CBS Weekend News",
    "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.cbsnews.com/video/122726-cbs-weekend-news/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "CBS News",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "12/27: CBS Weekend News",
+   "url": "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
    "week_of": "Dec 21, 2026"
   },
   "https://www.cbsnews.com/video/122726-sunday-morning/": {
@@ -8666,6 +8876,20 @@
    "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "NBC News",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097": {
    "_date": "2026-12-23",
    "category": "",
@@ -9422,6 +9646,20 @@
    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "NPR",
+   "score": 1,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "How the national culture is being shaped by hip-hop podcasters",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays": {
    "_date": "2026-12-27",
    "category": "",
@@ -9464,6 +9702,20 @@
    "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "NPR",
+   "score": 10,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "What are the Trump administration's goals with Cuba?",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts": {
    "_date": "2026-12-27",
    "category": "",
@@ -9476,6 +9728,20 @@
    "srcdate": "Dec 27, 2026",
    "srcdesc": "Serbia votes in presidential election in the wake of deadly factory blasts",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "NPR",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
    "week_of": "Dec 21, 2026"
   },
   "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder": {
@@ -10416,6 +10682,20 @@
    "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The New York Times",
+   "score": 2,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights",
+   "url": "https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html": {
    "_date": "2026-12-27",
    "category": "",
@@ -10848,6 +11128,20 @@
    "srcdate": "Dec 25, 2026",
    "srcdesc": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
    "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "PBS NewsHour",
+   "score": 6,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he won't sign AI chips export control bill but it will become law without him",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
    "week_of": "Dec 21, 2026"
   },
   "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china": {
@@ -12642,6 +12936,20 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Guardian",
+   "score": 2,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "US family killed in crash while driving wrongfully accused son home from jail",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video": {
    "_date": "2026-12-27",
    "category": "",
@@ -13860,6 +14168,48 @@
    "url": "https://www.washingtonpost.com/politics/2026/12/26/uncertain-future-complicated-past-latino-voting-rights/",
    "week_of": "Dec 21, 2026"
   },
+  "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Washington Post",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Democrats, poised to control Congress, pledge to check Trump on Cuba",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Washington Post",
+   "score": 4,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump to let chip export restrictions become law without his signature",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/",
+   "week_of": "Dec 21, 2026"
+  },
+  "https://www.washingtonpost.com/politics/2026/12/27/trump-says-he-will-ban-remittances-somalia-us-based-migrants/": {
+   "_date": "2026-12-27",
+   "category": "",
+   "dates": "Dec 27",
+   "event": "",
+   "impact": "",
+   "include": "",
+   "outlet": "The Washington Post",
+   "score": 14,
+   "srcdate": "Dec 27, 2026",
+   "srcdesc": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-says-he-will-ban-remittances-somalia-us-based-migrants/",
+   "week_of": "Dec 21, 2026"
+  },
   "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/": {
    "_date": "2026-12-27",
    "category": "",
@@ -14024,6 +14374,8 @@
   "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
   "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
   "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+  "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+  "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
   "https://thehill.com/homenews/analysis/6295780-trump-vance-nixon-revival/",
   "https://thehill.com/homenews/analysis/6298464-trump-administration-red-cross-deal/",
   "https://thehill.com/homenews/campaign/6292211-louisiana-republicans-johnson-scalise-seats/",
@@ -14052,9 +14404,11 @@
   "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
   "https://thehill.com/homenews/house/6298925-gop-firebrands-exit-house/",
   "https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension/",
+  "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
   "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
   "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
   "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+  "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
   "https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/",
   "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/",
   "https://thehill.com/homenews/senate/6295708-annie-andrews-graham-senate-staff/",
@@ -14430,6 +14784,7 @@
   "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
@@ -14441,8 +14796,10 @@
   "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
@@ -14710,6 +15067,7 @@
   "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
   "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
   "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+  "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
   "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
   "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
   "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
@@ -14742,6 +15100,7 @@
   "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
@@ -14873,13 +15232,17 @@
   "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
   "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
   "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
+  "https://www.bloomberg.com/news/articles/2026-12-27/brazil-extradites-alleged-russian-spy-as-soccer-star-returns",
   "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war",
+  "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
   "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
   "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
   "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured",
   "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
   "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power",
+  "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election",
   "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+  "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
   "https://www.bloomberg.com/news/features/2026-12-22/trump-s-150-million-no-bid-contract-reveals-new-foreign-aid-approach-in-africa",
   "https://www.bloomberg.com/news/features/2026-12-23/thailand-s-gen-z-led-a-protest-wave-then-the-streets-went-quiet",
   "https://www.bloomberg.com/news/newsletters/2026-12-21/gop-senators-show-renewed-willingness-to-break-with-trump",
@@ -15008,6 +15371,7 @@
   "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
   "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
   "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+  "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
   "https://www.cbsnews.com/news/trump-farm-bill-2026/",
   "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
   "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
@@ -15033,6 +15397,7 @@
   "https://www.cbsnews.com/video/122526-cbs-evening-news/",
   "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
   "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+  "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
   "https://www.cbsnews.com/video/122726-face-the-nation/",
   "https://www.cbsnews.com/video/122726-sunday-morning/",
   "https://www.cbsnews.com/video/2026-the-year-in-slang/",
@@ -15198,6 +15563,7 @@
   "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
   "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
   "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
+  "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
   "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819",
   "https://www.nbcnews.com/pop-culture/celebrity/richard-portnow-veteran-character-actor-sopranos-dies-79-rcna615952",
   "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261",
@@ -15321,13 +15687,16 @@
   "https://www.npr.org/2026/12/26/nx-s1-6091323/clint-eastwoods-co-star-in-gran-torino-weighs-in-on-films-complex-legacy",
   "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
   "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+  "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
   "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
   "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
   "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
   "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+  "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
   "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
   "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
   "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+  "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
   "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
   "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
   "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
@@ -15433,6 +15802,7 @@
   "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
   "https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html",
   "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+  "https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html",
   "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
   "https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html",
   "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
@@ -15495,6 +15865,7 @@
   "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
   "https://www.pbs.org/newshour/politics/trump-says-doral-charged-peanuts-for-g20-summit-top-democrat-wants-the-receipts",
   "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+  "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
   "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
   "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
   "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
@@ -15716,6 +16087,7 @@
   "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
   "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
   "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
   "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
   "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
   "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
@@ -15852,7 +16224,10 @@
   "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
   "https://www.washingtonpost.com/politics/2026/12/26/mass-shooting-survivor-is-about-use-her-new-statewide-office-push-gun-laws/",
   "https://www.washingtonpost.com/politics/2026/12/26/uncertain-future-complicated-past-latino-voting-rights/",
+  "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/",
   "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/",
+  "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/",
+  "https://www.washingtonpost.com/politics/2026/12/27/trump-says-he-will-ban-remittances-somalia-us-based-migrants/",
   "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/",
   "https://www.washingtonpost.com/politics/2026/12/27/warnock-makes-case-southerner-run-2028-is-it-him/",
   "https://www.washingtonpost.com/transportation/2026/12/27/last-cheap-new-car-america-is-about-be-sold/",
